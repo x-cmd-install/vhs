@@ -14,23 +14,23 @@ x install vhs
 
 ## Code insight
 
-Total: **16,792** lines of code across **48** files in the top 5 languages.
+Total: **19,659** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 10,689 | 0 | 0 | 1 |
-| Go | 6,032 | 773 | 873 | 44 |
-| Dockerfile | 36 | 10 | 11 | 1 |
+| Go | 8,902 | 1,059 | 1,047 | 52 |
+| Dockerfile | 33 | 9 | 10 | 1 |
 | Bitbake | 17 | 0 | 2 | 1 |
 | Makefile | 11 | 2 | 4 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.7 / 10**
+Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 7/19 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.1` (2026-09-24)
-- **Last commit**: 2026-09-24
+- **Last commit**: 2026-11-30
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 21,462 · **Forks**: 499 · **Open issues**: 267 · **Contributors**: 64
+- **Stars**: 21,478 · **Forks**: 500 · **Open issues**: 267 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 289 · **Open PRs**: 59 · **Closed issues**: 145 · **Open issues**: 122 · **Commits**: 762
+- **Releases**: 17 · **Merged PRs**: 290 · **Open PRs**: 58 · **Closed issues**: 145 · **Open issues**: 122 · **Commits**: 784
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 4 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 8 | 0 | 5 | 0 |
-| 90d | 2026-09-01 | 2 | 2 | 14 | 1 | 5 | 4 |
-| last180d | 2026-06-03 | 2 | 6 | 23 | 2 | 10 | 8 |
-| 360d | 2025-12-05 | 3 | 20 | 42 | 6 | 22 | 28 |
-| last720d | 2024-12-10 | 5 | 84 | 53 | 15 | 47 | 108 |
+| 30d | 2026-11-01 | 0 | 1 | 3 | 0 | 3 | 18 |
+| last60d | 2026-10-02 | 0 | 1 | 7 | 0 | 5 | 22 |
+| 90d | 2026-09-02 | 2 | 3 | 13 | 1 | 5 | 26 |
+| last180d | 2026-06-04 | 2 | 7 | 21 | 2 | 10 | 30 |
+| 360d | 2025-12-06 | 3 | 21 | 41 | 6 | 22 | 50 |
+| last720d | 2024-12-11 | 5 | 83 | 52 | 15 | 47 | 130 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:14:05Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:59:32Z._
