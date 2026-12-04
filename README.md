@@ -14,12 +14,12 @@ x install vhs
 
 ## Code insight
 
-Total: **19,659** lines of code across **56** files in the top 5 languages.
+Total: **20,156** lines of code across **58** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 10,689 | 0 | 0 | 1 |
-| Go | 8,902 | 1,059 | 1,047 | 52 |
+| Go | 9,399 | 1,122 | 1,073 | 54 |
 | Dockerfile | 33 | 9 | 10 | 1 |
 | Bitbake | 17 | 0 | 2 | 1 |
 | Makefile | 11 | 2 | 4 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.1` (2026-09-24)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-03
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 21,498 · **Forks**: 502 · **Open issues**: 283 · **Contributors**: 64
+- **Stars**: 21,521 · **Forks**: 505 · **Open issues**: 283 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 290 · **Open PRs**: 63 · **Closed issues**: 159 · **Open issues**: 124 · **Commits**: 784
+- **Releases**: 17 · **Merged PRs**: 303 · **Open PRs**: 52 · **Closed issues**: 172 · **Open issues**: 111 · **Commits**: 797
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 16 | 1 | 17 | 18 |
-| last60d | 2026-10-03 | 0 | 1 | 20 | 1 | 20 | 22 |
-| 90d | 2026-09-03 | 2 | 3 | 25 | 2 | 20 | 26 |
-| last180d | 2026-06-05 | 2 | 7 | 32 | 4 | 24 | 30 |
-| 360d | 2025-12-07 | 3 | 20 | 47 | 11 | 33 | 50 |
-| last720d | 2024-12-12 | 5 | 83 | 58 | 21 | 57 | 128 |
+| 30d | 2026-11-04 | 0 | 13 | 4 | 14 | 4 | 31 |
+| last60d | 2026-10-05 | 0 | 14 | 9 | 14 | 7 | 35 |
+| 90d | 2026-09-05 | 2 | 16 | 14 | 15 | 7 | 39 |
+| last180d | 2026-06-07 | 2 | 20 | 21 | 17 | 11 | 43 |
+| 360d | 2025-12-09 | 3 | 32 | 34 | 24 | 18 | 63 |
+| last720d | 2024-12-14 | 5 | 96 | 47 | 34 | 43 | 141 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:23:09Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:05:13Z._
