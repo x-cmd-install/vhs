@@ -47,22 +47,22 @@ x install vhs
 
 ## 流行度
 
-- **Star**: 21,549 · **Fork**: 506 · **开放 issue**: 286 · **贡献者**: 64
+- **Star**: 21,563 · **Fork**: 508 · **开放 issue**: 286 · **贡献者**: 64
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 304 · **开放 PR**: 51 · **已关闭 issue**: 172 · **开放 issue**: 114 · **提交数**: 799
+- **发布数**: 18 · **已合并 PR**: 304 · **开放 PR**: 52 · **已关闭 issue**: 172 · **开放 issue**: 114 · **提交数**: 799
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 14 | 3 | 14 | 7 | 32 |
-| last60d | 2026-10-06 | 1 | 15 | 8 | 14 | 10 | 36 |
-| 90d | 2026-09-06 | 3 | 17 | 13 | 15 | 10 | 40 |
-| last180d | 2026-06-08 | 3 | 21 | 20 | 17 | 14 | 44 |
-| 360d | 2025-12-10 | 4 | 33 | 33 | 24 | 21 | 64 |
-| last720d | 2024-12-15 | 6 | 97 | 46 | 34 | 46 | 143 |
+| 30d | 2026-11-06 | 1 | 14 | 4 | 14 | 7 | 0 |
+| last60d | 2026-10-07 | 1 | 15 | 9 | 14 | 10 | 0 |
+| 90d | 2026-09-07 | 3 | 17 | 13 | 15 | 10 | 0 |
+| last180d | 2026-06-09 | 3 | 21 | 20 | 17 | 14 | 0 |
+| 360d | 2025-12-11 | 4 | 33 | 34 | 24 | 21 | 0 |
+| last720d | 2024-12-16 | 6 | 96 | 47 | 34 | 46 | 143 |
 
 ## Release 资产
 
@@ -101,6 +101,20 @@ x install vhs
 | [vhs_2.0.0_x86.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86.apk) | 6.7 MiB | `other` |
 | [vhs_2.0.0_x86_64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86_64.apk) | 7.0 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/vhs) 上共有 **84** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.0.0` | ✅ latest |
+| Homebrew | `2.0.0` | ✅ latest |
+| Fedora rawhide | `0.12.1` | ⚠️ outdated |
+| Nix unstable | `0.12.1` | ⚠️ outdated |
+| Void | `2.0.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 vhs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vhs` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -110,4 +124,4 @@ vhs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:43:33Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:34:39Z._

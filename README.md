@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,549 · **Forks**: 506 · **Open issues**: 286 · **Contributors**: 64
+- **Stars**: 21,563 · **Forks**: 508 · **Open issues**: 286 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 304 · **Open PRs**: 51 · **Closed issues**: 172 · **Open issues**: 114 · **Commits**: 799
+- **Releases**: 18 · **Merged PRs**: 304 · **Open PRs**: 52 · **Closed issues**: 172 · **Open issues**: 114 · **Commits**: 799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 14 | 3 | 14 | 7 | 32 |
-| last60d | 2026-10-06 | 1 | 15 | 8 | 14 | 10 | 36 |
-| 90d | 2026-09-06 | 3 | 17 | 13 | 15 | 10 | 40 |
-| last180d | 2026-06-08 | 3 | 21 | 20 | 17 | 14 | 44 |
-| 360d | 2025-12-10 | 4 | 33 | 33 | 24 | 21 | 64 |
-| last720d | 2024-12-15 | 6 | 97 | 46 | 34 | 46 | 143 |
+| 30d | 2026-11-06 | 1 | 14 | 4 | 14 | 7 | 0 |
+| last60d | 2026-10-07 | 1 | 15 | 9 | 14 | 10 | 0 |
+| 90d | 2026-09-07 | 3 | 17 | 13 | 15 | 10 | 0 |
+| last180d | 2026-06-09 | 3 | 21 | 20 | 17 | 14 | 0 |
+| 360d | 2025-12-11 | 4 | 33 | 34 | 24 | 21 | 0 |
+| last720d | 2024-12-16 | 6 | 96 | 47 | 34 | 46 | 143 |
 
 ## Release assets
 
@@ -101,6 +101,20 @@ Lowest-scoring checks:
 | [vhs_2.0.0_x86.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86.apk) | 6.7 MiB | `other` |
 | [vhs_2.0.0_x86_64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86_64.apk) | 7.0 MiB | `other` |
 
+## Distribution status
+
+Reported by **84** distros on [repology.org](https://repology.org/project/vhs). **7** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.0.0` | ✅ latest |
+| Homebrew | `2.0.0` | ✅ latest |
+| Fedora rawhide | `0.12.1` | ⚠️ outdated |
+| Nix unstable | `0.12.1` | ⚠️ outdated |
+| Void | `2.0.0` | ✅ latest |
+| Alpine edge | `0.11.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vhs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -110,4 +124,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:43:33Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:34:38Z._
