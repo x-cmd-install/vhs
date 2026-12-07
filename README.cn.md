@@ -26,11 +26,11 @@ x install vhs
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.4 / 10**
+总评分: **5.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
+- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -47,22 +47,22 @@ x install vhs
 
 ## 流行度
 
-- **Star**: 21,563 · **Fork**: 508 · **开放 issue**: 286 · **贡献者**: 64
+- **Star**: 21,594 · **Fork**: 512 · **开放 issue**: 286 · **贡献者**: 64
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 304 · **开放 PR**: 52 · **已关闭 issue**: 172 · **开放 issue**: 114 · **提交数**: 799
+- **发布数**: 18 · **已合并 PR**: 304 · **开放 PR**: 53 · **已关闭 issue**: 172 · **开放 issue**: 114 · **提交数**: 799
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 14 | 4 | 14 | 7 | 0 |
-| last60d | 2026-10-07 | 1 | 15 | 9 | 14 | 10 | 0 |
-| 90d | 2026-09-07 | 3 | 17 | 13 | 15 | 10 | 0 |
-| last180d | 2026-06-09 | 3 | 21 | 20 | 17 | 14 | 0 |
-| 360d | 2025-12-11 | 4 | 33 | 34 | 24 | 21 | 0 |
-| last720d | 2024-12-16 | 6 | 96 | 47 | 34 | 46 | 143 |
+| 30d | 2026-11-07 | 1 | 14 | 5 | 14 | 7 | 28 |
+| last60d | 2026-10-08 | 1 | 15 | 10 | 14 | 10 | 36 |
+| 90d | 2026-09-08 | 3 | 17 | 14 | 15 | 10 | 37 |
+| last180d | 2026-06-10 | 3 | 21 | 21 | 17 | 14 | 44 |
+| 360d | 2025-12-12 | 4 | 33 | 35 | 24 | 21 | 63 |
+| last720d | 2024-12-17 | 6 | 96 | 48 | 34 | 46 | 142 |
 
 ## Release 资产
 
@@ -103,7 +103,7 @@ x install vhs
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/vhs) 上共有 **84** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/vhs) 上共有 **84** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**68** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -124,4 +124,4 @@ vhs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:34:39Z._
+_数据快照: `data/card/261207.yml` · 2026-12-07T09:26:17Z._

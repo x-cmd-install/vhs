@@ -26,11 +26,11 @@ Total: **20,158** lines of code across **58** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.4 / 10**
+Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 3/8 approved changesets -- score normalized to 3
+- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,563 · **Forks**: 508 · **Open issues**: 286 · **Contributors**: 64
+- **Stars**: 21,594 · **Forks**: 512 · **Open issues**: 286 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 304 · **Open PRs**: 52 · **Closed issues**: 172 · **Open issues**: 114 · **Commits**: 799
+- **Releases**: 18 · **Merged PRs**: 304 · **Open PRs**: 53 · **Closed issues**: 172 · **Open issues**: 114 · **Commits**: 799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 14 | 4 | 14 | 7 | 0 |
-| last60d | 2026-10-07 | 1 | 15 | 9 | 14 | 10 | 0 |
-| 90d | 2026-09-07 | 3 | 17 | 13 | 15 | 10 | 0 |
-| last180d | 2026-06-09 | 3 | 21 | 20 | 17 | 14 | 0 |
-| 360d | 2025-12-11 | 4 | 33 | 34 | 24 | 21 | 0 |
-| last720d | 2024-12-16 | 6 | 96 | 47 | 34 | 46 | 143 |
+| 30d | 2026-11-07 | 1 | 14 | 5 | 14 | 7 | 28 |
+| last60d | 2026-10-08 | 1 | 15 | 10 | 14 | 10 | 36 |
+| 90d | 2026-09-08 | 3 | 17 | 14 | 15 | 10 | 37 |
+| last180d | 2026-06-10 | 3 | 21 | 21 | 17 | 14 | 44 |
+| 360d | 2025-12-12 | 4 | 33 | 35 | 24 | 21 | 63 |
+| last720d | 2024-12-17 | 6 | 96 | 48 | 34 | 46 | 142 |
 
 ## Release assets
 
@@ -103,7 +103,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **84** distros on [repology.org](https://repology.org/project/vhs). **7** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+Reported by **84** distros on [repology.org](https://repology.org/project/vhs). **8** are ✅ on the latest upstream release, **68** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -124,4 +124,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:34:38Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:26:16Z._
