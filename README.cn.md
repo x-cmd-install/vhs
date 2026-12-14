@@ -26,12 +26,12 @@ x install vhs
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.1 / 10**
+总评分: **5.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 2/18 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,22 +47,22 @@ x install vhs
 
 ## 流行度
 
-- **Star**: 21,653 · **Fork**: 514 · **开放 issue**: 286 · **贡献者**: 65
+- **Star**: 21,662 · **Fork**: 515 · **开放 issue**: 287 · **贡献者**: 65
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 306 · **开放 PR**: 57 · **已关闭 issue**: 173 · **开放 issue**: 113 · **提交数**: 801
+- **发布数**: 18 · **已合并 PR**: 306 · **开放 PR**: 57 · **已关闭 issue**: 173 · **开放 issue**: 114 · **提交数**: 801
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 15 | 10 | 15 | 6 | 30 |
-| last60d | 2026-10-14 | 1 | 16 | 12 | 15 | 9 | 38 |
-| 90d | 2026-09-14 | 2 | 17 | 16 | 15 | 9 | 39 |
-| last180d | 2026-06-16 | 3 | 23 | 25 | 18 | 12 | 46 |
-| 360d | 2025-12-18 | 4 | 34 | 39 | 25 | 20 | 65 |
-| last720d | 2024-12-23 | 6 | 97 | 52 | 34 | 45 | 143 |
+| 30d | 2026-11-14 | 1 | 15 | 10 | 15 | 7 | 30 |
+| last60d | 2026-10-15 | 1 | 16 | 12 | 15 | 10 | 38 |
+| 90d | 2026-09-15 | 2 | 17 | 16 | 15 | 10 | 39 |
+| last180d | 2026-06-17 | 3 | 23 | 25 | 18 | 13 | 46 |
+| 360d | 2025-12-19 | 4 | 34 | 39 | 25 | 21 | 65 |
+| last720d | 2024-12-24 | 6 | 97 | 52 | 34 | 46 | 143 |
 
 ## Release 资产
 
@@ -110,4 +110,4 @@ vhs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:22:52Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:41:47Z._
