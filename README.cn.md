@@ -41,65 +41,65 @@ x install vhs
 
 ## 发布
 
-- **最新版本**: `v2.0.0` (2026-12-04)
-- **最近提交**: 2026-12-08
+- **最新版本**: `v2.0.1` (2026-12-16)
+- **最近提交**: 2026-12-16
 - **Release 含资产**: 32 个
 
 ## 流行度
 
-- **Star**: 21,610 · **Fork**: 516 · **开放 issue**: 287 · **贡献者**: 65
+- **Star**: 21,612 · **Fork**: 516 · **开放 issue**: 287 · **贡献者**: 65
 
 ## 累计统计
 
-- **发布数**: 18 · **已合并 PR**: 306 · **开放 PR**: 58 · **已关闭 issue**: 173 · **开放 issue**: 114 · **提交数**: 801
+- **发布数**: 19 · **已合并 PR**: 307 · **开放 PR**: 58 · **已关闭 issue**: 174 · **开放 issue**: 113 · **提交数**: 803
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 15 | 11 | 15 | 7 | 30 |
-| last60d | 2026-10-16 | 1 | 16 | 13 | 15 | 10 | 38 |
-| 90d | 2026-09-16 | 2 | 17 | 17 | 15 | 10 | 39 |
-| last180d | 2026-06-18 | 3 | 23 | 26 | 18 | 13 | 46 |
-| 360d | 2025-12-20 | 4 | 34 | 40 | 25 | 21 | 65 |
-| last720d | 2024-12-25 | 6 | 97 | 53 | 34 | 46 | 143 |
+| 30d | 2026-11-16 | 2 | 16 | 11 | 16 | 6 | 31 |
+| last60d | 2026-10-17 | 2 | 17 | 13 | 16 | 9 | 39 |
+| 90d | 2026-09-17 | 3 | 18 | 17 | 16 | 9 | 40 |
+| last180d | 2026-06-19 | 4 | 24 | 26 | 19 | 12 | 47 |
+| 360d | 2025-12-21 | 5 | 35 | 40 | 26 | 20 | 66 |
+| last720d | 2024-12-26 | 7 | 98 | 53 | 35 | 45 | 145 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/checksums.txt) | 2.8 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/checksums.txt.sigstore.json) | 9.9 KiB | `other` |
-| [vhs-2.0.0-1.aarch64.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0-1.aarch64.rpm) | 6.3 MiB | `runtime/rpm/aarch64` |
-| [vhs-2.0.0-1.armv7hl.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0-1.armv7hl.rpm) | 6.7 MiB | `runtime/rpm/armv7hl` |
-| [vhs-2.0.0-1.i386.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0-1.i386.rpm) | 6.7 MiB | `other` |
-| [vhs-2.0.0-1.x86_64.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0-1.x86_64.rpm) | 6.9 MiB | `runtime/rpm/x86_64` |
-| [vhs-2.0.0.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0.tar.gz) | 27.8 MiB | `native/unknown` |
-| [vhs-2.0.0.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs-2.0.0.tar.gz.sbom.json) | 141.3 KiB | `other` |
-| [vhs_2.0.0_aarch64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_aarch64.apk) | 6.4 MiB | `other` |
-| [vhs_2.0.0_amd64.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_amd64.deb) | 6.7 MiB | `runtime/deb/amd64` |
-| [vhs_2.0.0_arm64.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_arm64.deb) | 6.1 MiB | `runtime/deb/arm64` |
-| [vhs_2.0.0_armhf.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_armhf.deb) | 6.4 MiB | `runtime/deb/armhf` |
-| [vhs_2.0.0_armv7.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_armv7.apk) | 6.7 MiB | `other` |
-| [vhs_2.0.0_Darwin_arm64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_arm64.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
-| [vhs_2.0.0_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_arm64.tar.gz.sbom.json) | 97.2 KiB | `native/darwin/arm64` |
-| [vhs_2.0.0_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_x86_64.tar.gz) | 7.0 MiB | `native/darwin/x64` |
-| [vhs_2.0.0_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Darwin_x86_64.tar.gz.sbom.json) | 97.4 KiB | `native/darwin/x64` |
-| [vhs_2.0.0_i386.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_i386.deb) | 6.5 MiB | `runtime/deb/i386` |
-| [vhs_2.0.0_Linux_arm.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm.tar.gz) | 6.5 MiB | `native/linux/arm` |
-| [vhs_2.0.0_Linux_arm.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm.tar.gz.sbom.json) | 96.6 KiB | `native/linux/arm` |
-| [vhs_2.0.0_Linux_arm64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm64.tar.gz) | 6.1 MiB | `native/linux/arm64` |
-| [vhs_2.0.0_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_arm64.tar.gz.sbom.json) | 97.0 KiB | `native/linux/arm64` |
-| [vhs_2.0.0_Linux_i386.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_i386.tar.gz) | 6.5 MiB | `native/linux/x86` |
-| [vhs_2.0.0_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_i386.tar.gz.sbom.json) | 96.8 KiB | `native/linux/x86` |
-| [vhs_2.0.0_Linux_x86_64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_x86_64.tar.gz) | 6.7 MiB | `native/linux/x64` |
-| [vhs_2.0.0_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Linux_x86_64.tar.gz.sbom.json) | 97.2 KiB | `native/linux/x64` |
-| [vhs_2.0.0_Windows_i386.zip](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Windows_i386.zip) | 6.7 MiB | `native/win/x64` |
-| [vhs_2.0.0_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Windows_i386.zip.sbom.json) | 101.6 KiB | `native/win/x64` |
-| [vhs_2.0.0_Windows_x86_64.zip](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Windows_x86_64.zip) | 6.9 MiB | `native/win/x64` |
-| [vhs_2.0.0_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_Windows_x86_64.zip.sbom.json) | 102.0 KiB | `native/win/x64` |
-| [vhs_2.0.0_x86.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86.apk) | 6.7 MiB | `other` |
-| [vhs_2.0.0_x86_64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.0/vhs_2.0.0_x86_64.apk) | 7.0 MiB | `other` |
+| [checksums.txt](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/checksums.txt) | 2.8 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [vhs-2.0.1-1.aarch64.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1-1.aarch64.rpm) | 6.3 MiB | `runtime/rpm/aarch64` |
+| [vhs-2.0.1-1.armv7hl.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1-1.armv7hl.rpm) | 6.7 MiB | `runtime/rpm/armv7hl` |
+| [vhs-2.0.1-1.i386.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1-1.i386.rpm) | 6.7 MiB | `other` |
+| [vhs-2.0.1-1.x86_64.rpm](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1-1.x86_64.rpm) | 6.9 MiB | `runtime/rpm/x86_64` |
+| [vhs-2.0.1.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1.tar.gz) | 27.8 MiB | `native/unknown` |
+| [vhs-2.0.1.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1.tar.gz.sbom.json) | 141.3 KiB | `other` |
+| [vhs_2.0.1_aarch64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_aarch64.apk) | 6.4 MiB | `other` |
+| [vhs_2.0.1_amd64.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_amd64.deb) | 6.7 MiB | `runtime/deb/amd64` |
+| [vhs_2.0.1_arm64.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_arm64.deb) | 6.1 MiB | `runtime/deb/arm64` |
+| [vhs_2.0.1_armhf.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_armhf.deb) | 6.4 MiB | `runtime/deb/armhf` |
+| [vhs_2.0.1_armv7.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_armv7.apk) | 6.7 MiB | `other` |
+| [vhs_2.0.1_Darwin_arm64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz) | 6.4 MiB | `native/darwin/arm64` |
+| [vhs_2.0.1_Darwin_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz.sbom.json) | 97.2 KiB | `native/darwin/arm64` |
+| [vhs_2.0.1_Darwin_x86_64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz) | 7.0 MiB | `native/darwin/x64` |
+| [vhs_2.0.1_Darwin_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz.sbom.json) | 97.4 KiB | `native/darwin/x64` |
+| [vhs_2.0.1_i386.deb](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_i386.deb) | 6.5 MiB | `runtime/deb/i386` |
+| [vhs_2.0.1_Linux_arm.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm.tar.gz) | 6.5 MiB | `native/linux/arm` |
+| [vhs_2.0.1_Linux_arm.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm.tar.gz.sbom.json) | 96.6 KiB | `native/linux/arm` |
+| [vhs_2.0.1_Linux_arm64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz) | 6.1 MiB | `native/linux/arm64` |
+| [vhs_2.0.1_Linux_arm64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz.sbom.json) | 97.0 KiB | `native/linux/arm64` |
+| [vhs_2.0.1_Linux_i386.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_i386.tar.gz) | 6.5 MiB | `native/linux/x86` |
+| [vhs_2.0.1_Linux_i386.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_i386.tar.gz.sbom.json) | 96.8 KiB | `native/linux/x86` |
+| [vhs_2.0.1_Linux_x86_64.tar.gz](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz) | 6.7 MiB | `native/linux/x64` |
+| [vhs_2.0.1_Linux_x86_64.tar.gz.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz.sbom.json) | 97.2 KiB | `native/linux/x64` |
+| [vhs_2.0.1_Windows_i386.zip](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip) | 6.7 MiB | `native/win/x64` |
+| [vhs_2.0.1_Windows_i386.zip.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip.sbom.json) | 101.6 KiB | `native/win/x64` |
+| [vhs_2.0.1_Windows_x86_64.zip](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip) | 6.9 MiB | `native/win/x64` |
+| [vhs_2.0.1_Windows_x86_64.zip.sbom.json](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip.sbom.json) | 102.0 KiB | `native/win/x64` |
+| [vhs_2.0.1_x86.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_x86.apk) | 6.7 MiB | `other` |
+| [vhs_2.0.1_x86_64.apk](https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_x86_64.apk) | 7.0 MiB | `other` |
 
 ## 改进这些数据
 
@@ -110,4 +110,4 @@ vhs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T20:31:45Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T12:27:47Z._
