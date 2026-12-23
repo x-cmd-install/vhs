@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,655 · **Forks**: 522 · **Open issues**: 288 · **Contributors**: 65
+- **Stars**: 21,658 · **Forks**: 522 · **Open issues**: 288 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 16 | 16 | 15 | 6 | 31 |
-| last60d | 2026-10-23 | 2 | 17 | 18 | 16 | 10 | 39 |
-| 90d | 2026-09-23 | 3 | 18 | 22 | 16 | 10 | 39 |
-| last180d | 2026-06-25 | 4 | 24 | 32 | 19 | 13 | 46 |
-| 360d | 2025-12-27 | 5 | 35 | 45 | 26 | 20 | 66 |
-| last720d | 2025-01-01 | 7 | 98 | 59 | 34 | 46 | 145 |
+| 30d | 2026-11-23 | 2 | 16 | 16 | 15 | 6 | 31 |
+| last60d | 2026-10-24 | 2 | 17 | 18 | 16 | 10 | 39 |
+| 90d | 2026-09-24 | 3 | 18 | 22 | 16 | 10 | 39 |
+| last180d | 2026-06-26 | 4 | 24 | 32 | 19 | 13 | 46 |
+| 360d | 2025-12-28 | 5 | 35 | 45 | 26 | 20 | 66 |
+| last720d | 2025-01-02 | 7 | 98 | 59 | 34 | 46 | 145 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:36:47Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:58:00Z._
