@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,668 · **Forks**: 522 · **Open issues**: 288 · **Contributors**: 65
+- **Stars**: 21,669 · **Forks**: 523 · **Open issues**: 288 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 307 · **Open PRs**: 64 · **Closed issues**: 174 · **Open issues**: 114 · **Commits**: 803
+- **Releases**: 19 · **Merged PRs**: 307 · **Open PRs**: 68 · **Closed issues**: 174 · **Open issues**: 114 · **Commits**: 803
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 16 | 16 | 15 | 6 | 31 |
-| last60d | 2026-10-25 | 2 | 17 | 18 | 16 | 10 | 39 |
-| 90d | 2026-09-25 | 2 | 18 | 22 | 16 | 10 | 39 |
-| last180d | 2026-06-27 | 4 | 24 | 32 | 19 | 13 | 46 |
-| 360d | 2025-12-29 | 5 | 35 | 45 | 26 | 20 | 66 |
-| last720d | 2025-01-03 | 7 | 96 | 58 | 34 | 46 | 145 |
+| 30d | 2026-11-25 | 2 | 16 | 20 | 15 | 6 | 31 |
+| last60d | 2026-10-26 | 2 | 17 | 22 | 16 | 10 | 39 |
+| 90d | 2026-09-26 | 2 | 18 | 26 | 16 | 10 | 39 |
+| last180d | 2026-06-28 | 4 | 24 | 36 | 19 | 13 | 46 |
+| 360d | 2025-12-30 | 5 | 35 | 49 | 26 | 20 | 66 |
+| last720d | 2025-01-04 | 7 | 94 | 62 | 33 | 46 | 145 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for vhs lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:15Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:20:23Z._
