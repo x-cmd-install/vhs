@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2818,
       "digest": "sha256:7205bad640349461ac53dc42c08683d5ed2fbc797340a8901c2cefcac5019e71",
-      "download_count": 1208,
+      "download_count": 1350,
       "created_at": "2026-12-16T07:46:46Z",
       "updated_at": "2026-12-16T07:46:47Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9961,
       "digest": "sha256:85e82cb40368ba6026d8171b5cc6def67fb54b6ebdec0e5a77027d01199748e3",
-      "download_count": 945,
+      "download_count": 1056,
       "created_at": "2026-12-16T07:46:46Z",
       "updated_at": "2026-12-16T07:46:47Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/checksums.txt.sigstore.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 29173459,
       "digest": "sha256:70337eb0555f508997a6933fa3957b615018106153074899569284c799dadd4b",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:46Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs-2.0.1.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7041924,
       "digest": "sha256:baff563efa176cc17ad76fd03979b308c908efa749723e914a7810feff2a2f76",
-      "download_count": 165,
+      "download_count": 175,
       "created_at": "2026-12-16T07:46:46Z",
       "updated_at": "2026-12-16T07:46:47Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_amd64.deb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6407328,
       "digest": "sha256:36ff724050e6137933c9778e28c24241135f4add1ea9343a8b30b9a4bc1d2d02",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-12-16T07:46:46Z",
       "updated_at": "2026-12-16T07:46:47Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_arm64.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 6674192,
       "digest": "sha256:fd6ebdca9c4d824926c6eaf1d52c3ab164d47b122bcd155dbcb5bb8d0c5d0438",
-      "download_count": 1187,
+      "download_count": 1351,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_arm64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 7310985,
       "digest": "sha256:f83030b8caec560ba00635207e807b189b716eba6a2835374d557a93ec97dab1",
-      "download_count": 253,
+      "download_count": 260,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Darwin_x86_64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 6774352,
       "digest": "sha256:7a73603b4800519dbef6324dfac7e727887f35c0951c6c07ad1b1cb7c77df082",
-      "download_count": 31,
+      "download_count": 33,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 6414692,
       "digest": "sha256:40dd3f91461e95c20193bbec9b76089d1c164638a883e1cc9c83b588036f77a0",
-      "download_count": 578,
+      "download_count": 654,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_arm64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 6780941,
       "digest": "sha256:7810d0f550db947bc8dc75cb0b24f4b11f3cfcc0a113964cfc189b4225409e2e",
-      "download_count": 40,
+      "download_count": 43,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_i386.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 7049161,
       "digest": "sha256:3924d3e9fc9ae84704171475c4bc3d139a22b292025ed9d1c26dca1bd73ae9f2",
-      "download_count": 3395,
+      "download_count": 4115,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Linux_x86_64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 7076062,
       "digest": "sha256:aa192c655cdbc397339a8a0d8ed698a36224232277c487fac15fa46ac9e57c8f",
-      "download_count": 83,
+      "download_count": 94,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:46Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_i386.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 7240257,
       "digest": "sha256:b2177702508861425704e7ee8d1bc815f6f4dbd98267030ad06fa0491cedd077",
-      "download_count": 847,
+      "download_count": 915,
       "created_at": "2026-12-16T07:46:43Z",
       "updated_at": "2026-12-16T07:46:45Z",
       "browser_download_url": "https://github.com/charmbracelet/vhs/releases/download/v2.0.1/vhs_2.0.1_Windows_x86_64.zip"
